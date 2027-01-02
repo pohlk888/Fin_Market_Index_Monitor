@@ -1,6 +1,6 @@
 {
   "source": "TradingView + saved fallback",
-  "fetchedAt": 1798886932365,
+  "fetchedAt": 1798909725089,
   "quotes": [
     {
       "symbol": "SPY",
@@ -21,7 +21,7 @@
       "dayLow": 718.71,
       "open": 728.3,
       "volume": 65499483,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "SPY, SPX, ES1! drawdown <= -3.50%",
       "alarmTriggered": true
     },
@@ -44,7 +44,7 @@
       "dayLow": 656.97,
       "open": 668.32,
       "volume": 34306959,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "--",
       "alarmTriggered": false
     },
@@ -67,7 +67,7 @@
       "dayLow": 491.65,
       "open": 497.14,
       "volume": 2137971,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "--",
       "alarmTriggered": false
     },
@@ -90,7 +90,7 @@
       "dayLow": 258.08,
       "open": 261.7,
       "volume": 28384566,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "--",
       "alarmTriggered": false
     },
@@ -113,7 +113,7 @@
       "dayLow": 26.805,
       "open": 26.93,
       "volume": 2018958,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "--",
       "alarmTriggered": false
     },
@@ -136,7 +136,7 @@
       "dayLow": 7217.92,
       "open": 7314.37,
       "volume": 2139651956,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "SPY, SPX, ES1! drawdown <= -3.50%",
       "alarmTriggered": true
     },
@@ -159,7 +159,7 @@
       "dayLow": 24283.1979,
       "open": 24691.879,
       "volume": 6003704352,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "--",
       "alarmTriggered": false
     },
@@ -182,7 +182,7 @@
       "dayLow": 49236.86,
       "open": 49843.87,
       "volume": 373683592,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "--",
       "alarmTriggered": false
     },
@@ -205,7 +205,7 @@
       "dayLow": 17.36,
       "open": 17.62,
       "volume": null,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "--",
       "alarmTriggered": false
     },
@@ -228,7 +228,7 @@
       "dayLow": 4827.47,
       "open": 4840.9,
       "volume": null,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "--",
       "alarmTriggered": false
     },
@@ -251,7 +251,7 @@
       "dayLow": 60507.19,
       "open": 60564.52,
       "volume": null,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "--",
       "alarmTriggered": false
     },
@@ -274,7 +274,7 @@
       "dayLow": 22564.56,
       "open": 22573.67,
       "volume": null,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "--",
       "alarmTriggered": false
     },
@@ -297,7 +297,7 @@
       "dayLow": 3509.25,
       "open": 3526.11,
       "volume": 0,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "< 4100",
       "alarmTriggered": true
     },
@@ -320,7 +320,7 @@
       "dayLow": 1.30072,
       "open": 1.3019,
       "volume": 52769,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "--",
       "alarmTriggered": false
     },
@@ -343,7 +343,7 @@
       "dayLow": 3.2034,
       "open": 3.2048,
       "volume": 0,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "< 3.0500",
       "alarmTriggered": false
     },
@@ -366,7 +366,7 @@
       "dayLow": 14126.708,
       "open": 14205.496,
       "volume": 0,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "> 14200",
       "alarmTriggered": true
     },
@@ -389,7 +389,7 @@
       "dayLow": 5.1117,
       "open": 5.1143,
       "volume": 0,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "< 5.1000",
       "alarmTriggered": false
     },
@@ -412,7 +412,7 @@
       "dayLow": 25.365,
       "open": 25.407,
       "volume": 0,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "--",
       "alarmTriggered": false
     },
@@ -435,7 +435,7 @@
       "dayLow": 3577.3204,
       "open": 3578.366,
       "volume": 44920250000,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "--",
       "alarmTriggered": false
     },
@@ -458,7 +458,7 @@
       "dayLow": 3943.5668,
       "open": 3944.1655,
       "volume": 18694372800,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "--",
       "alarmTriggered": false
     },
@@ -481,7 +481,7 @@
       "dayLow": 10301.8532,
       "open": 10301.8532,
       "volume": 16975982000,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "--",
       "alarmTriggered": false
     },
@@ -504,7 +504,7 @@
       "dayLow": 38490.02,
       "open": 38903.94,
       "volume": null,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "--",
       "alarmTriggered": false
     },
@@ -527,7 +527,7 @@
       "dayLow": 5103.973,
       "open": 5115.284,
       "volume": null,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "--",
       "alarmTriggered": false
     },
@@ -550,7 +550,7 @@
       "dayLow": 7272,
       "open": 7387.75,
       "volume": 1397950,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "SPY, SPX, ES1! drawdown <= -3.50%",
       "alarmTriggered": true
     },
@@ -573,7 +573,7 @@
       "dayLow": 27267,
       "open": 27810.5,
       "volume": 442383,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "--",
       "alarmTriggered": false
     },
@@ -596,7 +596,7 @@
       "dayLow": 49549,
       "open": 50304,
       "volume": 49782,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "--",
       "alarmTriggered": false
     },
@@ -619,7 +619,7 @@
       "dayLow": 2617.1,
       "open": 2663.5,
       "volume": 182747,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "--",
       "alarmTriggered": false
     },
@@ -642,7 +642,7 @@
       "dayLow": 59850,
       "open": 60690,
       "volume": 1812,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "--",
       "alarmTriggered": false
     },
@@ -665,7 +665,7 @@
       "dayLow": 22542,
       "open": 22765,
       "volume": 41651,
-      "marketTime": 1798886932500,
+      "marketTime": 1798909725304,
       "alarmCriteria": "--",
       "alarmTriggered": false
     },
@@ -724,5 +724,5 @@
   },
   "cached": false,
   "generatedBy": "github-actions",
-  "generatedAt": 1798886932501
+  "generatedAt": 1798909725306
 }
